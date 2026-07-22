@@ -1,48 +1,106 @@
-<div align="center">
-  <h1>🌌 Nexus-iOS</h1>
-  <p><b>The Operating System for iOS AI Agent Harnesses</b></p>
-  
-  [![GitHub Trending](https://img.shields.io/badge/GitHub-Trending_#1-blueviolet?style=for-the-badge)](#)
-  [![Tuist Support](https://img.shields.io/badge/Tuist-Native-blue?style=for-the-badge)](#)
-  [![TCA Ready](https://img.shields.io/badge/TCA-Native-green?style=for-the-badge)](#)
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/nexus-logo-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/nexus-logo-light.png">
+    <img alt="Nexus-iOS" src="https://github.com/user-attachments/assets/nexus-logo-light.png" width="300">
+  </picture>
+</h1>
 
-</div>
+<p align="center">
+  <strong>The First Agent Operating System Built Exclusively for the Apple Ecosystem.</strong>
+</p>
 
-## What is Nexus-iOS?
+<p align="center">
+  <img src="https://img.shields.io/github/stars/iMartinDav/Nexus-iOS?style=for-the-badge&color=ffd700" alt="Stars" />
+  <img src="https://img.shields.io/github/forks/iMartinDav/Nexus-iOS?style=for-the-badge&color=ff8c00" alt="Forks" />
+  <img src="https://img.shields.io/github/contributors/iMartinDav/Nexus-iOS?style=for-the-badge&color=32cd32" alt="Contributors" />
+  <img src="https://img.shields.io/badge/Swift-6.0+-F05138.svg?style=for-the-badge&logo=swift" alt="Swift 6.0+" />
+  <img src="https://img.shields.io/badge/iOS-17.0+-black.svg?style=for-the-badge&logo=apple" alt="iOS 17.0+" />
+  <img src="https://img.shields.io/badge/macOS-14.0+-black.svg?style=for-the-badge&logo=apple" alt="macOS 14.0+" />
+  <img src="https://img.shields.io/github/license/iMartinDav/Nexus-iOS?style=for-the-badge&color=007ec6" alt="License" />
+</p>
 
-Nexus-iOS is not a config pack. It is a **complete operating system for AI agents** developing in the Apple Ecosystem. Inspired by the architecture of ECC and the virality of awesome-claude-skills, Nexus-iOS gives any LLM (Claude, Antigravity, Cursor, Hermes) the *skills*, *instincts*, and *commands* needed to autonomously build, refactor, and deploy iOS apps using modern standards: **SwiftUI, Tuist, and The Composable Architecture (TCA)**.
+## Supported AI Tools
 
-### Why Nexus?
-Most AI agents hallucinate when dealing with Xcode project files (`.xcodeproj`). They struggle with state management in complex apps. Nexus solves this by forcing agents into a Tuist-first, TCA-first paradigm with hundreds of atomic skills.
+Nexus-iOS is fully compatible with the leading AI agents and IDEs:
+<p align="center">
+  <code>Antigravity</code> • <code>Cursor</code> • <code>Claude Code</code> • <code>Codex</code> • <code>Hermes</code> • <code>Zed</code> • <code>Copilot</code>
+</p>
 
-## 🧠 Core Architecture
+## 🚀 What is Nexus-iOS?
 
-Nexus-iOS is divided into four main pillars:
+**Nexus-iOS** transforms your favorite AI coding assistant into a Senior iOS Architect. It provides a standardized operating system of **Skills, Agents, Rules, Commands, Hooks, and Adapters** specifically tuned for building modern iOS, macOS, watchOS, and visionOS applications using Swift 6, SwiftUI, and The Composable Architecture (TCA).
 
-### 1. Agents (`.agents/`)
-Pre-defined roles that dictate how an AI behaves.
-* `tuist-architect.md`: Masters project generation and graph dependencies.
-* `tca-reviewer.md`: Ensures strict unidirectional data flow.
-* `apple-hig-auditor.md`: Enforces Apple Human Interface Guidelines.
+Stop fighting your AI about `ObservableObject` vs `@Observable`. Stop explaining TCA reducer protocols. Nexus-iOS gives your AI the context, rules, and workflows it needs out of the box.
 
-### 2. Skills (`.skills/`)
-Atomic, highly-specific markdown files that teach the AI how to implement specific iOS features perfectly.
-* `swiftui-animations.md`
-* `coredata-migrations.md`
-* `widgetkit-liveactivities.md`
+## 🏗 Architecture
 
-### 3. Commands (`.commands/`)
-Executable scripts that agents can trigger to interact with the environment.
-* `/build` - Compiles the Tuist project.
-* `/audit-tca` - Scans for TCA anti-patterns.
-* `/deploy` - Triggers Fastlane.
+```mermaid
+graph TD
+    A[Nexus-iOS OS] --> B(Skills)
+    A --> C(Agents)
+    A --> D(Commands)
+    A --> E(Rules)
+    A --> F(Hooks)
+    A --> G(Adapters)
+    
+    B --> B1[SwiftUI / TCA]
+    C --> C1[Code Reviewer]
+    D --> D1[Scaffold Feature]
+    E --> E1[Strict Swift 6]
+    F --> F1[Git Hooks]
+    G --> G1[Antigravity, Cursor, etc.]
+```
 
-### 4. Plugins (`plugins/`)
-Native integrations for all major AI runners.
-* `.cursor`, `.claude`, `.antigravity`, `.hermes`, `.xcode`
+## ⚡️ Quick Start
 
-## 🚀 Quick Start
+Install Nexus-iOS in one command for your preferred environment:
 
-1. Clone Nexus into your iOS project root.
-2. Link your AI runner to the `plugins/` folder.
-3. Tell your Agent: `"Adopt the tuist-architect persona from Nexus and audit my project."`
+### Antigravity (Gemini CLI)
+```bash
+curl -fsSL https://raw.githubusercontent.com/iMartinDav/Nexus-iOS/main/install.sh | bash -s -- --target antigravity
+```
+
+### Cursor
+```bash
+curl -fsSL https://raw.githubusercontent.com/iMartinDav/Nexus-iOS/main/install.sh | bash -s -- --target cursor
+```
+
+### Claude Code
+```bash
+curl -fsSL https://raw.githubusercontent.com/iMartinDav/Nexus-iOS/main/install.sh | bash -s -- --target claude
+```
+
+## 📦 What's Inside
+
+| Component | Count | Description |
+|-----------|-------|-------------|
+| **Skills** | 30+ | Executable markdown capabilities for TCA, SwiftUI, Web3, testing, and more. |
+| **Agents** | 15+ | Specialized personas like `TCA-Architect`, `SwiftUI-Designer`, `CoreData-Expert`. |
+| **Commands** | 12+ | CLI macros for scaffolding, testing, and profiling. |
+| **Rules** | 11+ | Strict guidelines enforcing Swift 6, `@Sendable`, and proper architecture. |
+| **Hooks** | 5+ | Pre-commit and pre-push hooks to enforce rules automatically. |
+
+## 🛠 Skill Categories
+
+- **SwiftUI & UI/UX**: Deep integration with the latest Apple Human Interface Guidelines, custom layout APIs, and sensory feedback.
+- **TCA (The Composable Architecture)**: Advanced state management patterns, dependency injection, and effect handling.
+- **Infrastructure & Persistence**: SwiftData, Core Data, Keychain, and AppStorage synchronization.
+- **Testing**: XCTest, UI tests, point-free snapshot testing, and mutation testing.
+- **Web3 & Networking**: Seamless async/await API integration, WebSocket streaming, and secure enclave bridging.
+
+## ⚖️ Cross-AI Parity Table
+
+| Feature | Antigravity | Cursor | Claude Code | Zed | Copilot |
+|---------|:---:|:---:|:---:|:---:|:---:|
+| **Agent Personas** | ✅ | ✅ | ✅ | ⚠️ | ❌ |
+| **Dynamic Skills** | ✅ | ⚠️ | ✅ | ❌ | ❌ |
+| **Rules Enforcement**| ✅ | ✅ | ✅ | ✅ | ⚠️ |
+| **Command Execution**| ✅ | ❌ | ✅ | ❌ | ❌ |
+| **Multi-Agent** | ✅ | ❌ | ❌ | ❌ | ❌ |
+
+## 🤝 Contributing
+See [CONTRIBUTING.md](CONTRIBUTING.md) for details on how to add new Skills, Agents, or Rules.
+
+## 📄 License
+MIT License © 2026 iMartinDav. See [LICENSE](LICENSE) for details.

@@ -1,0 +1,12 @@
+---
+name: Nexus-iOS Rules
+description: Cursor rules for the Nexus-iOS project.
+---
+
+# Cursor Instructions
+
+When working in this project, use the `.commands/` scripts for building, linting, and testing.
+
+- Reference `.skills/` for domain-specific knowledge, modern Swift 6.0+, and Apple HIG.
+- Reference `.rules/` for architectural guidelines (e.g. TCA).
+- Reference `.agents/` for agentic workflows.

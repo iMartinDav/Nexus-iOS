@@ -1,0 +1,34 @@
+{
+  "hooks": [
+    {
+      "event": "SessionStart",
+      "description": "Load project context and recent session summary",
+      "script": ".hooks/session-start.sh"
+    },
+    {
+      "event": "PreBuild",
+      "description": "Validate Tuist manifest before generation",
+      "script": ".hooks/pre-build.sh"
+    },
+    {
+      "event": "PostBuild",
+      "description": "Parse build warnings and suggest fixes",
+      "script": ".hooks/post-build.sh"
+    },
+    {
+      "event": "PreCommit",
+      "description": "Run SwiftLint + security scan before commit",
+      "script": ".hooks/pre-commit.sh"
+    },
+    {
+      "event": "PostEdit",
+      "description": "Auto-format Swift file after edit",
+      "script": ".hooks/post-edit.sh"
+    },
+    {
+      "event": "SessionEnd",
+      "description": "Save session summary and learned patterns",
+      "script": ".hooks/session-end.sh"
+    }
+  ]
+}
