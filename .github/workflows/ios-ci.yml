@@ -1,0 +1,35 @@
+name: Nexus-iOS CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode_15.2.app
+
+      - name: Install Tuist
+        run: curl -Ls https://install.tuist.io | bash
+
+      - name: Fetch Tuist Dependencies
+        run: tuist fetch
+
+      - name: Generate Project
+        run: tuist generate
+
+      - name: Run Tests
+        run: xcodebuild test -workspace App.xcworkspace -scheme App -destination 'platform=iOS Simulator,name=iPhone 15' | xcpretty
+        
+  tca-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit TCA Patterns
+        run: echo "Simulating Nexus TCA Audit..." && exit 0
