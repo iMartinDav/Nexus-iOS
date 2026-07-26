@@ -56,16 +56,22 @@ if [ $DRY_RUN -eq 1 ]; then
 fi
 
 echo -e "📂 Creating directories..."
-mkdir -p "$INSTALL_DIR/skills"
-mkdir -p "$INSTALL_DIR/agents"
-mkdir -p "$INSTALL_DIR/rules"
-mkdir -p "$INSTALL_DIR/commands"
+mkdir -p "$INSTALL_DIR/.skills"
+mkdir -p "$INSTALL_DIR/.agents"
+mkdir -p "$INSTALL_DIR/.rules"
+mkdir -p "$INSTALL_DIR/.commands"
+mkdir -p "$INSTALL_DIR/.hooks"
 
 echo -e "📦 Copying files..."
-cp -R skills/* "$INSTALL_DIR/skills/" 2>/dev/null || true
-cp -R agents/* "$INSTALL_DIR/agents/" 2>/dev/null || true
-cp -R rules/* "$INSTALL_DIR/rules/" 2>/dev/null || true
-cp -R commands/* "$INSTALL_DIR/commands/" 2>/dev/null || true
+cp -R .skills/* "$INSTALL_DIR/.skills/" 2>/dev/null || true
+cp -R .agents/* "$INSTALL_DIR/.agents/" 2>/dev/null || true
+cp -R .rules/* "$INSTALL_DIR/.rules/" 2>/dev/null || true
+cp -R .commands/* "$INSTALL_DIR/.commands/" 2>/dev/null || true
+cp -R .hooks/* "$INSTALL_DIR/.hooks/" 2>/dev/null || true
+
+echo -e "🔌 Copying adapters..."
+mkdir -p "$INSTALL_DIR/adapters"
+cp -R adapters/* "$INSTALL_DIR/adapters/" 2>/dev/null || true
 
 echo -e "${GREEN}✅ Nexus-iOS installed successfully for $TARGET!${NC}"
 echo -e "Restart your agent/IDE to apply the changes."

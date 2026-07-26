@@ -20,39 +20,44 @@
   <img src="https://img.shields.io/github/license/iMartinDav/Nexus-iOS?style=for-the-badge&color=007ec6" alt="License" />
 </p>
 
-## Supported AI Tools
-
-Nexus-iOS is fully compatible with the leading AI agents and IDEs:
 <p align="center">
   <code>Antigravity</code> • <code>Cursor</code> • <code>Claude Code</code> • <code>Codex</code> • <code>Hermes</code> • <code>Zed</code> • <code>Copilot</code>
 </p>
 
-## 🚀 What is Nexus-iOS?
+---
 
-**Nexus-iOS** transforms your favorite AI coding assistant into a Senior iOS Architect. It provides a standardized operating system of **Skills, Agents, Rules, Commands, Hooks, and Adapters** specifically tuned for building modern iOS, macOS, watchOS, and visionOS applications using Swift 6, SwiftUI, and The Composable Architecture (TCA).
+## Why Nexus-iOS?
 
-Stop fighting your AI about `ObservableObject` vs `@Observable`. Stop explaining TCA reducer protocols. Nexus-iOS gives your AI the context, rules, and workflows it needs out of the box.
+Stop fighting your AI about `ObservableObject` vs `@Observable`. Stop explaining TCA reducer protocols. Stop watching your AI generate iOS 13 code patterns.
 
-## 🏗 Architecture
+**Nexus-iOS gives your AI the context, rules, and workflows it needs out of the box.**
 
-```mermaid
-graph TD
-    A[Nexus-iOS OS] --> B(Skills)
-    A --> C(Agents)
-    A --> D(Commands)
-    A --> E(Rules)
-    A --> F(Hooks)
-    A --> G(Adapters)
-    
-    B --> B1[SwiftUI / TCA]
-    C --> C1[Code Reviewer]
-    D --> D1[Scaffold Feature]
-    E --> E1[Strict Swift 6]
-    F --> F1[Git Hooks]
-    G --> G1[Antigravity, Cursor, etc.]
-```
+Your AI coding assistant becomes a Senior iOS Architect who:
+- Knows Swift 6 strict concurrency inside and out
+- Writes modern SwiftUI with @Observable macro
+- Implements TCA patterns correctly every time
+- Follows Apple Human Interface Guidelines
+- Writes comprehensive tests
+- Deploys with confidence
 
-## ⚡️ Quick Start
+---
+
+## What You Get
+
+| Component | Count | What It Does |
+|-----------|-------|--------------|
+| **Skills** | 34+ | Executable markdown capabilities for SwiftUI, TCA, Web3, testing, security |
+| **Agents** | 18+ | Specialized personas: TCA Architect, SwiftUI Designer, Security Reviewer |
+| **Commands** | 12+ | CLI macros: scaffold features, run tests, deploy to TestFlight |
+| **Rules** | 11+ | Strict guidelines enforcing Swift 6, @Sendable, proper architecture |
+| **Hooks** | 7+ | Pre-commit and pre-push hooks to enforce rules automatically |
+| **Adapters** | 7+ | First-class support for all major AI tools |
+
+**Total: 89+ components working together to make your AI an iOS expert.**
+
+---
+
+## Quick Start
 
 Install Nexus-iOS in one command for your preferred environment:
 
@@ -71,36 +76,145 @@ curl -fsSL https://raw.githubusercontent.com/iMartinDav/Nexus-iOS/main/install.s
 curl -fsSL https://raw.githubusercontent.com/iMartinDav/Nexus-iOS/main/install.sh | bash -s -- --target claude
 ```
 
-## 📦 What's Inside
+### Codex
+```bash
+curl -fsSL https://raw.githubusercontent.com/iMartinDav/Nexus-iOS/main/install.sh | bash -s -- --target codex
+```
 
-| Component | Count | Description |
-|-----------|-------|-------------|
-| **Skills** | 30+ | Executable markdown capabilities for TCA, SwiftUI, Web3, testing, and more. |
-| **Agents** | 15+ | Specialized personas like `TCA-Architect`, `SwiftUI-Designer`, `CoreData-Expert`. |
-| **Commands** | 12+ | CLI macros for scaffolding, testing, and profiling. |
-| **Rules** | 11+ | Strict guidelines enforcing Swift 6, `@Sendable`, and proper architecture. |
-| **Hooks** | 5+ | Pre-commit and pre-push hooks to enforce rules automatically. |
+---
 
-## 🛠 Skill Categories
+## Skill Categories
 
-- **SwiftUI & UI/UX**: Deep integration with the latest Apple Human Interface Guidelines, custom layout APIs, and sensory feedback.
-- **TCA (The Composable Architecture)**: Advanced state management patterns, dependency injection, and effect handling.
-- **Infrastructure & Persistence**: SwiftData, Core Data, Keychain, and AppStorage synchronization.
-- **Testing**: XCTest, UI tests, point-free snapshot testing, and mutation testing.
-- **Web3 & Networking**: Seamless async/await API integration, WebSocket streaming, and secure enclave bridging.
+### SwiftUI & UI/UX
+Deep integration with the latest Apple Human Interface Guidelines, custom layout APIs, and sensory feedback.
+- `swiftui-accessibility.md` - VoiceOver, Dynamic Type, reduced motion
+- `swiftui-animations.md` - PhaseAnimator, withAnimation, transitions
+- `swiftui-glassmorphism.md` - Modern visual effects
+- `swiftui-scrollview.md` - ScrollViewReader, paging, custom scroll effects
+- `swiftui-navigation.md` - NavigationStack, NavigationPath, deep linking
 
-## ⚖️ Cross-AI Parity Table
+### TCA (The Composable Architecture)
+Advanced state management patterns, dependency injection, and effect handling.
+- `tca-reducer-patterns.md` - @Dependency, Reducer protocol, scoping
+- `tca-testing.md` - TestStore, exhaustive testing, timing
+- `tca-effects.md` - Async streams, long-running effects
+- `tca-dependencies.md` - Dependency injection, preview providers
+- `tca-navigation.md` - NavigationStack, sheet presentation
 
-| Feature | Antigravity | Cursor | Claude Code | Zed | Copilot |
-|---------|:---:|:---:|:---:|:---:|:---:|
-| **Agent Personas** | ✅ | ✅ | ✅ | ⚠️ | ❌ |
-| **Dynamic Skills** | ✅ | ⚠️ | ✅ | ❌ | ❌ |
-| **Rules Enforcement**| ✅ | ✅ | ✅ | ✅ | ⚠️ |
-| **Command Execution**| ✅ | ❌ | ✅ | ❌ | ❌ |
-| **Multi-Agent** | ✅ | ❌ | ❌ | ❌ | ❌ |
+### Infrastructure & Persistence
+SwiftData, Core Data, Keychain, and AppStorage synchronization.
+- `swiftdata-patterns.md` - @Model, migrations, queries
+- `cloudkit-sync.md` - NSPersistentCloudKitContainer
+- `keychain-security.md` - Keychain Services, Secure Enclave
+- `storekit2-iap.md` - In-app purchases, subscriptions
 
-## 🤝 Contributing
-See [CONTRIBUTING.md](CONTRIBUTING.md) for details on how to add new Skills, Agents, or Rules.
+### Testing
+XCTest, UI tests, point-free snapshot testing, and mutation testing.
+- `tca-testing.md` - TestStore patterns
+- `swiftlint-swiftformat.md` - Code quality tools
 
-## 📄 License
+### Web3 & Networking
+Seamless async/await API integration, WebSocket streaming, and secure enclave bridging.
+- `networking-async.md` - URLSession, async/await, Codable
+- `web3-wallet-connect.md` - WalletConnect, Ethereum
+- `crypto-data-display.md` - Real-time price feeds
+
+---
+
+## Cross-AI Parity
+
+Nexus-iOS works with all major AI tools. Here's what each gets:
+
+| Feature | Antigravity | Cursor | Claude Code | Codex | Zed | Copilot |
+|---------|:-----------:|:------:|:-----------:|:-----:|:---:|:-------:|
+| **Agent Personas** | ✅ | ✅ | ✅ | ✅ | ⚠️ | ❌ |
+| **Dynamic Skills** | ✅ | ⚠️ | ✅ | ✅ | ❌ | ❌ |
+| **Rules Enforcement**| ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ |
+| **Command Execution**| ✅ | ❌ | ✅ | ✅ | ❌ | ❌ |
+| **Multi-Agent** | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+
+---
+
+## Architecture
+
+```
+Nexus-iOS
+├── Skills (34+)        # Executable markdown capabilities
+│   ├── SwiftUI         # UI components, animations, accessibility
+│   ├── TCA             # State management, reducers, effects
+│   ├── Infrastructure  # Persistence, networking, security
+│   └── Web3            # Crypto, wallets, blockchain
+├── Agents (18+)        # Specialized AI personas
+│   ├── TCA Architect   # Reviews reducer patterns
+│   ├── SwiftUI Designer# Enforces HIG compliance
+│   └── Security Reviewer# Checks for vulnerabilities
+├── Commands (12+)      # CLI automation macros
+│   ├── build           # Build project
+│   ├── test            # Run all tests
+│   └── deploy          # Deploy to TestFlight
+├── Rules (11+)         # Strict guidelines
+│   ├── Swift 6         # Concurrency, Sendable
+│   ├── SwiftUI         # Architecture patterns
+│   └── TCA             # Convention enforcement
+├── Hooks (7+)          # Git hooks
+│   ├── pre-commit      # Lint, format, type check
+│   └── pre-push        # Run tests
+└── Adapters (7+)       # AI tool integrations
+    ├── Antigravity     # Gemini CLI
+    ├── Cursor          # Cursor IDE
+    └── Claude Code     # Anthropic's Claude
+```
+
+---
+
+## Installation Profiles
+
+Choose the right profile for your needs:
+
+### Minimal
+```bash
+./install.sh --target claude --profile minimal
+```
+- Core skills only (SwiftUI, TCA basics)
+- Essential rules
+- No hooks
+
+### Core (Default)
+```bash
+./install.sh --target claude --profile core
+```
+- All skills
+- All agents
+- Essential rules
+- Basic hooks
+
+### Full
+```bash
+./install.sh --target claude --profile full
+```
+- Everything in Core
+- All hooks (pre-commit, pre-push)
+- All commands
+- Advanced adapters
+
+---
+
+## Contributing
+
+We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for:
+- How to add new Skills
+- How to add new Agents
+- How to add new Commands
+- PR templates and review process
+
+---
+
+## License
+
 MIT License © 2026 iMartinDav. See [LICENSE](LICENSE) for details.
+
+---
+
+<p align="center">
+  <strong>Built with by the iOS community</strong>
+</p>

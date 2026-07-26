@@ -1,0 +1,55 @@
+# macOS
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+build/
+*.pbxuser
+*.perspective
+*.perspectivev3
+!default.pbxuser
+!default.perspectivev3
+
+# Swift Package Manager
+.build/
+Packages/
+Package.pins
+Package.resolved
+*.xcodeproj
+
+# Tuist
+Tuist/.build/
+Derived/
+
+# Bundler
+.bundle/
+vendor/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# SPM
+.swiftpm/
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+.nexus/memory/*.log
