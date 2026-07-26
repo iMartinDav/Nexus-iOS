@@ -28,7 +28,7 @@
 
 ## Why Nexus-iOS?
 
-Stop fighting your AI about `ObservableObject` vs `@Observable`. Stop explaining TCA reducer protocols. Stop watching your AI generate iOS 13 code patterns.
+**Stop fighting your AI about `ObservableObject` vs `@Observable`. Stop explaining TCA reducer protocols. Stop watching your AI generate iOS 13 code patterns.**
 
 **Nexus-iOS gives your AI the context, rules, and workflows it needs out of the box.**
 
@@ -46,14 +46,14 @@ Your AI coding assistant becomes a Senior iOS Architect who:
 
 | Component | Count | What It Does |
 |-----------|-------|--------------|
-| **Skills** | 34+ | Executable markdown capabilities for SwiftUI, TCA, Web3, testing, security |
+| **Skills** | 40+ | Executable capabilities for SwiftUI, TCA, fastlane, Tuist, Core ML, CI/CD |
 | **Agents** | 18+ | Specialized personas: TCA Architect, SwiftUI Designer, Security Reviewer |
 | **Commands** | 12+ | CLI macros: scaffold features, run tests, deploy to TestFlight |
 | **Rules** | 11+ | Strict guidelines enforcing Swift 6, @Sendable, proper architecture |
 | **Hooks** | 7+ | Pre-commit and pre-push hooks to enforce rules automatically |
 | **Adapters** | 7+ | First-class support for all major AI tools |
 
-**Total: 89+ components working together to make your AI an iOS expert.**
+**Total: 95+ components working together to make your AI an iOS expert.**
 
 ---
 
@@ -61,9 +61,9 @@ Your AI coding assistant becomes a Senior iOS Architect who:
 
 Install Nexus-iOS in one command for your preferred environment:
 
-### Antigravity (Gemini CLI)
+### Claude Code
 ```bash
-curl -fsSL https://raw.githubusercontent.com/iMartinDav/Nexus-iOS/main/install.sh | bash -s -- --target antigravity
+curl -fsSL https://raw.githubusercontent.com/iMartinDav/Nexus-iOS/main/install.sh | bash -s -- --target claude
 ```
 
 ### Cursor
@@ -71,9 +71,9 @@ curl -fsSL https://raw.githubusercontent.com/iMartinDav/Nexus-iOS/main/install.s
 curl -fsSL https://raw.githubusercontent.com/iMartinDav/Nexus-iOS/main/install.sh | bash -s -- --target cursor
 ```
 
-### Claude Code
+### Antigravity (Gemini CLI)
 ```bash
-curl -fsSL https://raw.githubusercontent.com/iMartinDav/Nexus-iOS/main/install.sh | bash -s -- --target claude
+curl -fsSL https://raw.githubusercontent.com/iMartinDav/Nexus-iOS/main/install.sh | bash -s -- --target antigravity
 ```
 
 ### Codex
@@ -83,10 +83,41 @@ curl -fsSL https://raw.githubusercontent.com/iMartinDav/Nexus-iOS/main/install.s
 
 ---
 
+## Real Tools, Real Integration
+
+Nexus-iOS wraps real iOS development tools into skills your AI can use:
+
+### Deployment & CI/CD
+| Skill | Tool | What It Does |
+|-------|------|--------------|
+| `fastlane-setup.md` | Fastlane | Automates builds, TestFlight, App Store deployment |
+| `xcode-cloud-cicd.md` | Xcode Cloud | Apple's native CI/CD platform |
+| `github-actions-ios.md` | GitHub Actions | Cross-platform CI/CD automation |
+
+### Project Management
+| Skill | Tool | What It Does |
+|-------|------|--------------|
+| `tuist-project-setup.md` | Tuist | Xcode project generation, modularization, caching |
+| `swiftlint-swiftformat.md` | SwiftLint/SwiftFormat | Code quality and formatting |
+
+### On-Device AI
+| Skill | Tool | What It Does |
+|-------|------|--------------|
+| `core-ml-integration.md` | Core ML | On-device machine learning inference |
+| `vision-framework.md` | Vision | Image analysis and computer vision |
+
+### Architecture
+| Skill | Tool | What It Does |
+|-------|------|--------------|
+| `tca-reducer-patterns.md` | TCA | State management with Composable Architecture |
+| `swiftui-modern-patterns.md` | SwiftUI | @Observable, NavigationStack, async/await |
+| `swiftdata-patterns.md` | SwiftData | Modern persistence layer |
+
+---
+
 ## Skill Categories
 
 ### SwiftUI & UI/UX
-Deep integration with the latest Apple Human Interface Guidelines, custom layout APIs, and sensory feedback.
 - `swiftui-accessibility.md` - VoiceOver, Dynamic Type, reduced motion
 - `swiftui-animations.md` - PhaseAnimator, withAnimation, transitions
 - `swiftui-glassmorphism.md` - Modern visual effects
@@ -94,36 +125,27 @@ Deep integration with the latest Apple Human Interface Guidelines, custom layout
 - `swiftui-navigation.md` - NavigationStack, NavigationPath, deep linking
 
 ### TCA (The Composable Architecture)
-Advanced state management patterns, dependency injection, and effect handling.
 - `tca-reducer-patterns.md` - @Dependency, Reducer protocol, scoping
 - `tca-testing.md` - TestStore, exhaustive testing, timing
 - `tca-effects.md` - Async streams, long-running effects
 - `tca-dependencies.md` - Dependency injection, preview providers
 - `tca-navigation.md` - NavigationStack, sheet presentation
 
-### Infrastructure & Persistence
-SwiftData, Core Data, Keychain, and AppStorage synchronization.
-- `swiftdata-patterns.md` - @Model, migrations, queries
-- `cloudkit-sync.md` - NSPersistentCloudKitContainer
-- `keychain-security.md` - Keychain Services, Secure Enclave
-- `storekit2-iap.md` - In-app purchases, subscriptions
-
-### Testing
-XCTest, UI tests, point-free snapshot testing, and mutation testing.
-- `tca-testing.md` - TestStore patterns
+### Infrastructure & CI/CD
+- `fastlane-setup.md` - Fastlane automation
+- `xcode-cloud-cicd.md` - Xcode Cloud setup
+- `github-actions-ios.md` - GitHub Actions workflows
+- `tuist-project-setup.md` - Tuist project generation
 - `swiftlint-swiftformat.md` - Code quality tools
 
-### Web3 & Networking
-Seamless async/await API integration, WebSocket streaming, and secure enclave bridging.
-- `networking-async.md` - URLSession, async/await, Codable
-- `web3-wallet-connect.md` - WalletConnect, Ethereum
-- `crypto-data-display.md` - Real-time price feeds
+### On-Device AI
+- `core-ml-integration.md` - Core ML model integration
+- `vision-framework.md` - Computer vision
+- `create-ml-training.md` - On-device model training
 
 ---
 
 ## Cross-AI Parity
-
-Nexus-iOS works with all major AI tools. Here's what each gets:
 
 | Feature | Antigravity | Cursor | Claude Code | Codex | Zed | Copilot |
 |---------|:-----------:|:------:|:-----------:|:-----:|:---:|:-------:|
@@ -135,47 +157,13 @@ Nexus-iOS works with all major AI tools. Here's what each gets:
 
 ---
 
-## Architecture
-
-```
-Nexus-iOS
-├── Skills (34+)        # Executable markdown capabilities
-│   ├── SwiftUI         # UI components, animations, accessibility
-│   ├── TCA             # State management, reducers, effects
-│   ├── Infrastructure  # Persistence, networking, security
-│   └── Web3            # Crypto, wallets, blockchain
-├── Agents (18+)        # Specialized AI personas
-│   ├── TCA Architect   # Reviews reducer patterns
-│   ├── SwiftUI Designer# Enforces HIG compliance
-│   └── Security Reviewer# Checks for vulnerabilities
-├── Commands (12+)      # CLI automation macros
-│   ├── build           # Build project
-│   ├── test            # Run all tests
-│   └── deploy          # Deploy to TestFlight
-├── Rules (11+)         # Strict guidelines
-│   ├── Swift 6         # Concurrency, Sendable
-│   ├── SwiftUI         # Architecture patterns
-│   └── TCA             # Convention enforcement
-├── Hooks (7+)          # Git hooks
-│   ├── pre-commit      # Lint, format, type check
-│   └── pre-push        # Run tests
-└── Adapters (7+)       # AI tool integrations
-    ├── Antigravity     # Gemini CLI
-    ├── Cursor          # Cursor IDE
-    └── Claude Code     # Anthropic's Claude
-```
-
----
-
 ## Installation Profiles
-
-Choose the right profile for your needs:
 
 ### Minimal
 ```bash
 ./install.sh --target claude --profile minimal
 ```
-- Core skills only (SwiftUI, TCA basics)
+- Core skills only
 - Essential rules
 - No hooks
 
@@ -193,7 +181,7 @@ Choose the right profile for your needs:
 ./install.sh --target claude --profile full
 ```
 - Everything in Core
-- All hooks (pre-commit, pre-push)
+- All hooks
 - All commands
 - Advanced adapters
 
@@ -201,7 +189,7 @@ Choose the right profile for your needs:
 
 ## Contributing
 
-We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for:
+See [CONTRIBUTING.md](CONTRIBUTING.md) for:
 - How to add new Skills
 - How to add new Agents
 - How to add new Commands
@@ -212,9 +200,3 @@ We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for:
 ## License
 
 MIT License © 2026 iMartinDav. See [LICENSE](LICENSE) for details.
-
----
-
-<p align="center">
-  <strong>Built with by the iOS community</strong>
-</p>
