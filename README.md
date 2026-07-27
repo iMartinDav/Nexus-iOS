@@ -42,6 +42,30 @@ Your AI coding assistant becomes a Senior iOS Architect who:
 
 ---
 
+## Features
+
+| Feature | Description |
+|---------|-------------|
+| 🎯 **Skills** | 40+ executable capabilities wrapping real iOS tools |
+| 🤖 **Agents** | 18+ specialized personas for different domains |
+| 📏 **Rules** | 11+ strict guidelines for Swift 6 and modern patterns |
+| ⚡ **Commands** | 12+ CLI macros for common tasks |
+| 🔗 **Hooks** | 7+ pre-commit and pre-push automation |
+| 🔌 **Adapters** | 7+ support for major AI tools |
+
+---
+
+## Quick Links
+
+- 🚀 [Quick Start](#quick-start)
+- 📚 [Skills Documentation](docs/api/SKILLS.md)
+- 🛠️ [Getting Started Guide](docs/guides/GETTING-STARTED.md)
+- 🤝 [Contributing](CONTRIBUTING.md)
+- 📝 [Changelog](CHANGELOG.md)
+- 📜 [License](LICENSE)
+
+---
+
 ## What You Get
 
 | Component | Count | What It Does |
@@ -197,6 +221,26 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for:
 
 ---
 
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=iMartinDav/Nexus-iOS&type=Date)](https://star-history.com/#iMartinDav/Nexus-iOS&Date)
+
+---
+
+## Related Projects
+
+- [ECC (Everything Claude Code)](https://github.com/affaan-m/ecc) - The original agent harness
+- [Superpowers](https://github.com/anthropics/claude-code-superpowers) - Claude Code superpowers
+- [Awesome AI Tools](https://github.com/cheahjs/awesome-ai-tools) - Curated list of AI tools
+
+---
+
 ## License
 
 MIT License © 2026 iMartinDav. See [LICENSE](LICENSE) for details.
+
+---
+
+<p align="center">
+  <strong>Built with ❤️ for the Apple developer community</strong>
+</p>
